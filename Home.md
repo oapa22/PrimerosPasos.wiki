@@ -30,9 +30,11 @@
 </p>
 </div>
 
+# Mentores
+
 <div>
 <p style = 'text-align:center;'>
-<img src="x" width="800px">
+<img src="https://cdn.discordapp.com/attachments/1254727745196265563/1254729434976485481/image.png?ex=667a8d59&is=66793bd9&hm=49089af53426349f283f2fa33047dae85bb220074373e8d38788a7f2cff39097&" width="800px">
 </p>
 </div>
 
