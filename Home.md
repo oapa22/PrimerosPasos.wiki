@@ -104,15 +104,17 @@
 </p>
 </div>
 
+# Inicio de Sesión
+
 <div>
 <p style = 'text-align:center;'>
-<img src="x" width="800px">
+<img src="https://cdn.discordapp.com/attachments/1254727745196265563/1254732962205798400/image.png?ex=667a90a2&is=66793f22&hm=f8f4636e5b1b96e5c0f8ca2c15e71bacf5b5ba30b5ce8fad7b807201ff6664dc&" width="800px">
 </p>
 </div>
 
 <div>
 <p style = 'text-align:center;'>
-<img src="x" width="800px">
+<img src="https://cdn.discordapp.com/attachments/1254727745196265563/1254733058599288902/image.png?ex=667a90b8&is=66793f38&hm=4464f2cfd6a8d6d30ec2f99bad10ed044896959d10563115b1b746a887de4580&" width="800px">
 </p>
 </div>
 
