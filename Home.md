@@ -76,15 +76,17 @@
 </p>
 </div>
 
+# Registro
+
 <div>
 <p style = 'text-align:center;'>
-<img src="x" width="800px">
+<img src="https://cdn.discordapp.com/attachments/1254727745196265563/1254731985348464651/image.png?ex=667a8fb9&is=66793e39&hm=5b168e183f4be834fc56939e549df754704f23da238f452c21975e2b8edcc707&" width="800px">
 </p>
 </div>
 
 <div>
 <p style = 'text-align:center;'>
-<img src="x" width="800px">
+<img src="https://cdn.discordapp.com/attachments/1254727745196265563/1254732106609721374/image.png?ex=667a8fd6&is=66793e56&hm=38b7f01ad92e43755d5cd2e047e135c11cb311960ec4dda79dd822da772c975d&" width="800px">
 </p>
 </div>
 
