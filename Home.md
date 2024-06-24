@@ -17,15 +17,6 @@
 </p>
 </div>
 
-<div style="border: 1px solid #ccc; padding: 10px; border-radius: 5px;">
-**Modders:**
-- hz404
-- Amasugi
-- Rossi
-- eeezzzeee
-</div>
-<button>xd</button>
-
 # Videos
 
 <div>
@@ -43,25 +34,25 @@
 
 <div>
 <p style = 'text-align:center;'>
-<img src="https://cdn.discordapp.com/attachments/1254727745196265563/1254729434976485481/image.png?ex=667a8d59&is=66793bd9&hm=49089af53426349f283f2fa33047dae85bb220074373e8d38788a7f2cff39097&" width="400px">
+<img src="https://cdn.discordapp.com/attachments/1254727745196265563/1254730273136836609/image.png?ex=667a8e20&is=66793ca0&hm=356cf765208dc46c0106a8dc4616ee63d0d805e0d7126d4d2f57965ad5ea6d79&" width="800px">
 </p>
 </div>
 
 <div>
 <p style = 'text-align:center;'>
-<img src="x" width="800px">
+<img src="https://cdn.discordapp.com/attachments/1254727745196265563/1254730351276855346/image.png?ex=667a8e33&is=66793cb3&hm=d69344f7512058da34548ba583741ca8b9553b0467f6355925a8cc0107402cf4&" width="800px">
 </p>
 </div>
 
 <div>
 <p style = 'text-align:center;'>
-<img src="x" width="800px">
+<img src="https://cdn.discordapp.com/attachments/1254727745196265563/1254730470348816425/image.png?ex=667a8e4f&is=66793ccf&hm=fea6a7ba788f39da524273f216b5b5b45d7fa68669c1194815cd6691e9115080&" width="800px">
 </p>
 </div>
 
 <div>
 <p style = 'text-align:center;'>
-<img src="x" width="800px">
+<img src="https://cdn.discordapp.com/attachments/1254727745196265563/1254730540796346390/image.png?ex=667a8e60&is=66793ce0&hm=77d9b057b1f8012b9a84040f2b7a26db294fde9748bf089308474e08ffe675ae&" width="800px">
 </p>
 </div>
 
