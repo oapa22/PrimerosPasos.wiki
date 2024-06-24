@@ -90,15 +90,17 @@
 </p>
 </div>
 
+# Pago
+
 <div>
 <p style = 'text-align:center;'>
-<img src="x" width="800px">
+<img src="https://cdn.discordapp.com/attachments/1254727745196265563/1254732771625275512/image.png?ex=667a9074&is=66793ef4&hm=034dde23c197af7bda021db3f7a63be88a515500ed4a972e99f82104ded60b2b&" width="800px">
 </p>
 </div>
 
 <div>
 <p style = 'text-align:center;'>
-<img src="x" width="800px">
+<img src="https://cdn.discordapp.com/attachments/1254727745196265563/1254732700989001748/image.png?ex=667a9063&is=66793ee3&hm=26a19892a6f29325075710cff753f3d9cd7a071b501001a8c02d966255be52b5&" width="800px">
 </p>
 </div>
 
