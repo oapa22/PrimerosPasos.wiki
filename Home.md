@@ -56,21 +56,23 @@
 </p>
 </div>
 
+# Membresías
+
 <div>
 <p style = 'text-align:center;'>
-<img src="x" width="800px">
+<img src="https://cdn.discordapp.com/attachments/1254727745196265563/1254731130545111040/image.png?ex=667a8eed&is=66793d6d&hm=cd1d9c76cc1702416485b716c31b4f1bb6e4caf665c1a917c26f7500de0dc87b&" width="800px">
 </p>
 </div>
 
 <div>
 <p style = 'text-align:center;'>
-<img src="x" width="800px">
+<img src="https://cdn.discordapp.com/attachments/1254727745196265563/1254731057555705856/image.png?ex=667a8edb&is=66793d5b&hm=9c5d51ef60179edbf73d1972e91f69efb2f934e581a29f3292147a463ac85a57&" width="800px">
 </p>
 </div>
 
 <div>
 <p style = 'text-align:center;'>
-<img src="x" width="800px">
+<img src="https://cdn.discordapp.com/attachments/1254727745196265563/1254731497814884403/image.png?ex=667a8f44&is=66793dc4&hm=4f845318985d85c73a45bbcf338e33f9ceb95359e38ffbb645c43417825ace50&" width="800px">
 </p>
 </div>
 
