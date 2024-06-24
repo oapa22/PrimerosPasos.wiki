@@ -118,20 +118,30 @@
 </p>
 </div>
 
+# Confirmar transacción
+
 <div>
 <p style = 'text-align:center;'>
-<img src="x" width="800px">
+<img src="https://cdn.discordapp.com/attachments/1254727745196265563/1254733547101753354/image.png?ex=667a912d&is=66793fad&hm=19e2f8567e8a26695f5b7fe8f4b10b09883f4067255790f634654806fb79c1a9&" width="800px">
 </p>
 </div>
 
 <div>
 <p style = 'text-align:center;'>
-<img src="x" width="800px">
+<img src="https://cdn.discordapp.com/attachments/1254727745196265563/1254733635118956596/image.png?ex=667a9142&is=66793fc2&hm=98702604fa1f92d7a384cb6bd24fe687c6cf2b32befd24df24ab385d3faecccf&" width="800px">
+</p>
+</div>
+
+# Plataformas de aprendizaje
+
+<div>
+<p style = 'text-align:center;'>
+<img src="https://cdn.discordapp.com/attachments/1254727745196265563/1254733985427361912/image.png?ex=667a9195&is=66794015&hm=7af53938cf06a2affda779dfb0f4373d7794a2e912051e1756f998b98a8e26cc&" width="800px">
 </p>
 </div>
 
 <div>
 <p style = 'text-align:center;'>
-<img src="x" width="800px">
+<img src="https://cdn.discordapp.com/attachments/1254727745196265563/1254734043249901588/image.png?ex=667a91a3&is=66794023&hm=94feae0af7ec03ee39771c6a6aa977a87a8e1bda9baaa9622392424dcaf972f6&" width="800px">
 </p>
 </div>
