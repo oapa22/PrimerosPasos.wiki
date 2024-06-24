@@ -7,7 +7,7 @@
 
 <div>
 <p style = 'text-align:center;'>
-<img src="https://cdn.discordapp.com/attachments/1254727745196265563/1254728703997382737/image.png?ex=667a8caa&is=66793b2a&hm=9de052e1de662d03164cebe9cf1d34de72449908a20161092ab243c3cb4d0ab7&" width="800px">
+<img src="https://cdn.discordapp.com/attachments/1254727745196265563/1254728703997382737/image.png?ex=667a8caa&is=66793b2a&hm=9de052e1de662d03164cebe9cf1d34de72449908a20161092ab243c3cb4d0ab7&" width="400px">
 </p>
 </div>
 
