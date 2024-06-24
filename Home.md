@@ -1,3 +1,22 @@
+# Página principal
+<div>
+<p style = 'text-align:center;'>
+<img src="https://cdn.discordapp.com/attachments/1254727745196265563/1254728379454722088/image.png?ex=667a8c5d&is=66793add&hm=cd988b56d83caa3975a56f75248815e5daa2770afec09e27b254d24bd2d2d542&" width="800px">
+</p>
+</div>
+
+<div>
+<p style = 'text-align:center;'>
+<img src="https://cdn.discordapp.com/attachments/1254727745196265563/1254728703997382737/image.png?ex=667a8caa&is=66793b2a&hm=9de052e1de662d03164cebe9cf1d34de72449908a20161092ab243c3cb4d0ab7&" width="800px">
+</p>
+</div>
+
+<div>
+<p style = 'text-align:center;'>
+<img src="https://cdn.discordapp.com/attachments/1254727745196265563/1254728800420233318/image.png?ex=667a8cc1&is=66793b41&hm=10b81e8b9c6d1cf6e7baad67e7a311659c733ee5e749d7766f8cb0cbb7b97c1d&" width="800px">
+</p>
+</div>
+
 <div>
 <p style = 'text-align:center;'>
 <img src="https://cdn.discordapp.com/attachments/1254727745196265563/1254727758215647285/image.png?ex=667a8bc9&is=66793a49&hm=9a8733859f445606ec4838e540cab4a4218900ab9c03a9329c7a07e6c43d713c&" width="800px">
@@ -6,24 +25,6 @@
 <div>
 <p style = 'text-align:center;'>
 <img src="https://cdn.discordapp.com/attachments/1254727745196265563/1254728114022383666/image.png?ex=667a8c1e&is=66793a9e&hm=54de8a642cbd9cba8de95e8151dd3bb59a44d83575880e19c0ed57f1b3df594a&" width="800px">
-</p>
-</div>
-
-<div>
-<p style = 'text-align:center;'>
-<img src="x" width="800px">
-</p>
-</div>
-
-<div>
-<p style = 'text-align:center;'>
-<img src="x" width="800px">
-</p>
-</div>
-
-<div>
-<p style = 'text-align:center;'>
-<img src="x" width="800px">
 </p>
 </div>
 
