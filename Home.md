@@ -17,6 +17,14 @@
 </p>
 </div>
 
+<div style="border: 1px solid #ccc; padding: 10px; border-radius: 5px;">
+**Modders:**
+- hz404
+- Amasugi
+- Rossi
+- eeezzzeee
+</div>
+
 # Videos
 
 <div>
